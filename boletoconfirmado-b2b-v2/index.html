@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boleto Confirmado | Plataforma de Boletería Marca Blanca (MX & USA)</title>
+  <meta
+    name="description"
+    content="Lanza tu propia boletera marca blanca en México y Estados Unidos. Tu dominio, tus datos, cobros en MXN/USD, tarjetas y efectivo OXXO."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Boleto Confirmado Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="7" fill="#25df74" />
+            <path
+              d="M8.5 14.5L12.2 18.2L19.8 10.2"
+              stroke="#0a0a0a"
+              stroke-width="2.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">
+          boleto<strong>confirmado</strong><span class="brand-tld">.mx</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#vista-movil" data-i18n="nav_mobile">Vista Móvil</a>
+        <a href="#marca-blanca" data-i18n="nav_whitelabel">Marca Blanca</a>
+        <a href="#herramientas" data-i18n="nav_tools">Herramientas</a>
+        <a href="#soluciones" data-i18n="nav_solutions">Soluciones</a>
+        <a href="#demo" data-i18n="nav_demo">Demo</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <button type="button" class="lang-btn active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <a
+          href="#"
+          class="btn btn-primary btn-sm wa-direct-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="nav_cta"
+        >
+          Agendar Demo
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO (DARK) ================= -->
+    <section class="hero section-dark" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="pill-badge">
+            <span class="live-dot"></span>
+            <span data-i18n="hero_badge">Boletería Marca Blanca · México &amp; USA</span>
+          </div>
+
+          <h1 data-i18n="hero_title">
+            Tu propia boletera. Tu marca, tus datos y tus cobros.
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Infraestructura tecnológica lista para vender boletos bajo tu propio dominio en México y Estados Unidos. Cobra en MXN o USD con tarjetas y efectivo OXXO sin ceder el control de tu audiencia.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              href="#"
+              class="btn btn-primary wa-direct-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.87 11.87 0 005.78 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.73.98 1-3.63-.24-.37a9.85 9.85 0 01-1.52-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.89 6.99c0 5.46-4.44 9.88-9.9 9.88zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.2 5.07 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+              </svg>
+              <span data-i18n="hero_cta_wa">Solicitar Demo por WhatsApp</span>
+            </a>
+
+            <a href="#demo" class="btn btn-outline-light" data-i18n="hero_cta_form">
+              Cotizar Proyecto
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>100%</strong>
+              <span data-i18n="metric_brand">Marca blanca y dominio propio</span>
+            </div>
+            <div class="metric">
+              <strong>MXN / USD</strong>
+              <span data-i18n="metric_currency">Cobros binacionales y OXXO</span>
+            </div>
+            <div class="metric">
+              <strong>&lt; 1 seg</strong>
+              <span data-i18n="metric_qr">Validación QR en puerta</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE WHITE-LABEL SIMULATOR -->
+        <div class="simulator-card reveal" aria-label="Simulador interactivo de plataforma marca blanca">
+          <div class="sim-topbar">
+            <div class="sim-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="sim-url">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 7V5a3.5 3.5 0 117 0v2M3.5 7h9v6.5h-9V7z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>boletos.<strong>tuempresa</strong>.com</span>
+            </div>
+            <div class="sim-currency-switch" role="group" aria-label="Moneda del simulador">
+              <button type="button" class="sim-curr-btn active" data-currency="MXN">MXN</button>
+              <button type="button" class="sim-curr-btn" data-currency="USD">USD</button>
+            </div>
+          </div>
+
+          <div class="sim-body">
+            <div class="sim-event-header">
+              <div>
+                <span class="sim-tag" data-i18n="sim_tag">VISTA PREVIA INTERACTIVA</span>
+                <h2 class="sim-title" data-i18n="sim_event_title">Arena Central · Zona VIP</h2>
+              </div>
+              <span class="sim-live-badge" data-i18n="sim_live">En vivo</span>
+            </div>
+
+            <div class="sim-stage" data-i18n="sim_stage">ESCENARIO / CANCHA</div>
+
+            <div class="sim-seat-grid" id="simSeatGrid" role="group" aria-label="Selector interactivo de asientos">
+              <!-- Fila A -->
+              <button type="button" class="sim-seat sold" disabled aria-label="A1 vendido">A1</button>
+              <button type="button" class="sim-seat" data-seat="A2" data-tier="vip">A2</button>
+              <button type="button" class="sim-seat selected" data-seat="A3" data-tier="vip">A3</button>
+              <button type="button" class="sim-seat selected" data-seat="A4" data-tier="vip">A4</button>
+              <button type="button" class="sim-seat" data-seat="A5" data-tier="vip">A5</button>
+              <button type="button" class="sim-seat sold" disabled aria-label="A6 vendido">A6</button>
+              <!-- Fila B -->
+              <button type="button" class="sim-seat" data-seat="B1" data-tier="pref">B1</button>
+              <button type="button" class="sim-seat" data-seat="B2" data-tier="pref">B2</button>
+              <button type="button" class="sim-seat sold" disabled aria-label="B3 vendido">B3</button>
+              <button type="button" class="sim-seat sold" disabled aria-label="B4 vendido">B4</button>
+              <button type="button" class="sim-seat" data-seat="B5" data-tier="pref">B5</button>
+              <button type="button" class="sim-seat" data-seat="B6" data-tier="pref">B6</button>
+            </div>
+
+            <div class="sim-legend">
+              <span><i class="dot dot-avail"></i> <em data-i18n="sim_avail">Disponible</em></span>
+              <span><i class="dot dot-sel"></i> <em data-i18n="sim_selected">Seleccionado</em></span>
+              <span><i class="dot dot-sold"></i> <em data-i18n="sim_sold">Vendido</em></span>
+            </div>
+
+            <div class="sim-checkout-bar">
+              <div>
+                <small class="sim-label" id="simSeatList">A3, A4</small>
+                <div class="sim-total" id="simTotal">$3,200 MXN</div>
+              </div>
+              <div class="sim-payments" id="simPaymentBadges">
+                <span>Visa/MC</span>
+                <span>OXXO</span>
+                <span>SPEI</span>
+              </div>
+            </div>
+
+            <p class="sim-hint" data-i18n="sim_hint">
+              Haz clic en los asientos o cambia entre MXN / USD para probar tu checkout marca blanca.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NUEVA SECCIÓN: EXPERIENCIA MÓVIL (LIGHT + CONVERGENCIA) ================= -->
+    <section class="section section-light mobile-showcase-section" id="vista-movil">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="eyebrow" data-i18n="mob_eyebrow">EXPERIENCIA MOBILE-FIRST</span>
+          <h2 data-i18n="mob_title">Así luce tu boletera en el celular de tus asistentes</h2>
+          <p data-i18n="mob_subtitle">
+            Más del 85% de los boletos se compran desde smartphone. Cada cliente opera con su propio dominio, estética oscura o clara y compra fluida en segundos.
+          </p>
+        </div>
+
+        <div class="phones-stage converge-group">
+          <!-- TELÉFONO IZQUIERDO: CARTELERA / LISTADO -->
+          <div class="phone-wrap phone-side" data-converge="left" data-distance="110" data-rotate="-4">
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen phone-screen-dark">
+                <div class="phone-status">
+                  <span>11:53</span>
+                  <span class="status-icons" aria-hidden="true">5G · 98%</span>
+                </div>
+                <div class="phone-url-bar">
+                  <span class="lock-dot"></span>
+                  <span>boletos.clubnorte.mx</span>
+                </div>
+
+                <div class="phone-app-header">
+                  <span class="mini-client-logo">CLUB NORTE FC</span>
+                  <span class="mini-currency-pill">MXN</span>
+                </div>
+
+                <div class="phone-event-list">
+                  <div class="phone-event-item">
+                    <div class="pe-thumb pe-thumb-1">J14</div>
+                    <div class="pe-info">
+                      <strong data-i18n="ph1_ev1_title">Club Norte vs. Atlético</strong>
+                      <small data-i18n="ph1_ev1_date">Sáb 18 Abr · 19:00 · Estadio Norte</small>
+                      <span class="pe-btn" data-i18n="ph_tickets_btn">Boletos</span>
+                    </div>
+                  </div>
+
+                  <div class="phone-event-item">
+                    <div class="pe-thumb pe-thumb-2">VIP</div>
+                    <div class="pe-info">
+                      <strong data-i18n="ph1_ev2_title">Abono Temporada 2026</strong>
+                      <small data-i18n="ph1_ev2_date">Acceso total + Palco preferente</small>
+                      <span class="pe-btn" data-i18n="ph_tickets_btn">Boletos</span>
+                    </div>
+                  </div>
+
+                  <div class="phone-event-item">
+                    <div class="pe-thumb pe-thumb-3">COPA</div>
+                    <div class="pe-info">
+                      <strong data-i18n="ph1_ev3_title">Clásico Regional Copa</strong>
+                      <small data-i18n="ph1_ev3_date">Mié 29 Abr · 20:30 · Venta activa</small>
+                      <span class="pe-btn" data-i18n="ph_tickets_btn">Boletos</span>
+                    </div>
+                  </div>
+
+                  <div class="phone-event-item">
+                    <div class="pe-thumb pe-thumb-4">SUB</div>
+                    <div class="pe-info">
+                      <strong data-i18n="ph1_ev4_title">Noche de Afición &amp; Meet</strong>
+                      <small data-i18n="ph1_ev4_date">Vie 8 May · Acceso con QR</small>
+                      <span class="pe-btn" data-i18n="ph_tickets_btn">Boletos</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="phone-caption" data-i18n="ph1_cap">Cartelera multi-evento bajo tu dominio</p>
+          </div>
+
+          <!-- TELÉFONO CENTRAL (DESTACADO): EVENTO PRINCIPAL CONCIERTO -->
+          <div class="phone-wrap phone-center" data-converge="up" data-distance="65">
+            <div class="phone-frame phone-frame-featured">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen phone-screen-dark">
+                <div class="phone-status">
+                  <span>11:50</span>
+                  <span class="status-icons" aria-hidden="true">5G · 100%</span>
+                </div>
+                <div class="phone-url-bar">
+                  <span class="lock-dot"></span>
+                  <span>tickets.arenalive.com</span>
+                </div>
+
+                <div class="phone-app-header">
+                  <span class="mini-client-logo">ARENA LIVE</span>
+                  <span class="mini-currency-pill">USD / MXN</span>
+                </div>
+
+                <div class="phone-hero-poster">
+                  <div class="poster-rings" aria-hidden="true"></div>
+                  <span class="poster-badge">LIVE TOUR</span>
+                  <div class="poster-title">NEON PULSE</div>
+                  <span class="poster-sub">WORLD ARENA SERIES</span>
+                </div>
+
+                <div class="phone-event-detail">
+                  <h3 data-i18n="ph2_title">Neon Pulse — Weekend Live</h3>
+                  <p class="ped-date" data-i18n="ph2_date">Sáb 24 Oct · 21:00 a 02:00</p>
+                  <p class="ped-venue">ARENA CENTRAL · CDMX / LAS VEGAS</p>
+
+                  <div class="ped-price-row">
+                    <div>
+                      <small data-i18n="ph2_from">Desde</small>
+                      <strong>$85 USD</strong>
+                    </div>
+                    <span class="ped-cta" data-i18n="ph2_cta">Comprar Boletos</span>
+                  </div>
+
+                  <div class="ped-pay-strip">
+                    <span>Apple Pay</span>
+                    <span>Visa/MC</span>
+                    <span>OXXO</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="phone-caption phone-caption-main" data-i18n="ph2_cap">Página de evento y checkout en 3 pasos</p>
+          </div>
+
+          <!-- TELÉFONO DERECHO: FESTIVAL / TEMA CLARO -->
+          <div class="phone-wrap phone-side" data-converge="right" data-distance="110" data-rotate="4">
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen phone-screen-light">
+                <div class="phone-status phone-status-light">
+                  <span>11:47</span>
+                  <span class="status-icons" aria-hidden="true">5G · 92%</span>
+                </div>
+                <div class="phone-url-bar phone-url-light">
+                  <span class="lock-dot"></span>
+                  <span>fest.saboresmx.com</span>
+                </div>
+
+                <div class="phone-fest-banner">
+                  <span class="fest-mini-brand">SABORES &amp; VINO</span>
+                  <strong class="fest-display">VALLE FEST<br />2026</strong>
+                  <span class="fest-sub" data-i18n="ph3_sub">Gastronomía, Música &amp; Experiencias</span>
+                  <small class="fest-date" data-i18n="ph3_date">14 – 16 Nov · Valle de Guadalupe</small>
+                  <span class="fest-cta" data-i18n="ph3_cta">Obtener Accesos</span>
+                </div>
+
+                <div class="phone-fest-details">
+                  <strong data-i18n="ph3_details_label">Detalles del evento</strong>
+                  <p data-i18n="ph3_details_desc">
+                    Tres días de chefs invitados, catas VIP y escenarios al aire libre con boleto QR instantáneo.
+                  </p>
+                  <div class="fest-tags">
+                    <span>VIP Pass</span>
+                    <span>3-Day</span>
+                    <span>OXXO / Card</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="phone-caption" data-i18n="ph3_cap">Estética clara u oscura 100% adaptable</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROPUESTA DE VALOR MARCA BLANCA (DARK + CONVERGENCIA) ================= -->
+    <section class="section section-dark" id="marca-blanca">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <span class="eyebrow" data-i18n="wl_eyebrow">PROPUESTA DE VALOR MARCA BLANCA</span>
+          <h2 data-i18n="wl_title">Una infraestructura global, 100% bajo tu identidad</h2>
+          <p data-i18n="wl_subtitle">
+            Deja de enviar tráfico a boleteras externas que se quedan con tus clientes. Construye tu propio ecosistema de ventas con tecnología probada en eventos de alto volumen.
+          </p>
+        </div>
+
+        <div class="value-grid converge-group">
+          <article class="value-card value-card-dark" data-converge="left" data-distance="85">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18" />
+              </svg>
+            </div>
+            <h3 data-i18n="wl_card1_title">Dominio y marca propios</h3>
+            <p data-i18n="wl_card1_desc">
+              Publica en tu propio dominio (boletos.tumarca.com), con tus colores, tipografía, correos transaccionales y boletos digitales sin marcas de terceros.
+            </p>
+          </article>
+
+          <article class="value-card value-card-dark" data-converge="left" data-distance="35">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L4 5v6c0 5.5 3.4 10.6 8 12 4.6-1.4 8-6.5 8-12V5l-8-3z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 data-i18n="wl_card2_title">Control total de tus datos</h3>
+            <p data-i18n="wl_card2_desc">
+              Conserva el 100% de tu base de compradores. Integra tus píxeles de Meta, Google Analytics y CRM para remarketing y venta cruzada de próximos eventos.
+            </p>
+          </article>
+
+          <article class="value-card value-card-dark" data-converge="right" data-distance="35">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="3" />
+                <path d="M2 10h20M6 15h4" />
+              </svg>
+            </div>
+            <h3 data-i18n="wl_card3_title">Cobros en MXN y USD</h3>
+            <p data-i18n="wl_card3_desc">
+              Opera en México y Estados Unidos desde un mismo panel. Configura cargos por servicio a tu medida y recibe liquidaciones claras y predecibles.
+            </p>
+          </article>
+
+          <article class="value-card value-card-dark" data-converge="right" data-distance="85">
+            <div class="icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 7h16v10H4z" />
+                <path d="M8 12h.01M12 12h4M7 3v4M17 3v4" />
+              </svg>
+            </div>
+            <h3 data-i18n="wl_card4_title">Tarjetas y efectivo OXXO</h3>
+            <p data-i18n="wl_card4_desc">
+              Maximiza tu conversión aceptando Visa, Mastercard, Amex, Apple Pay, Google Pay, transferencias SPEI y pago en efectivo en miles de tiendas OXXO.
+            </p>
+          </article>
+        </div>
+
+        <div class="payment-strip reveal">
+          <span class="payment-strip-label" data-i18n="pay_strip_label">Métodos y monedas compatibles:</span>
+          <div class="payment-pills">
+            <span class="pay-pill">MXN $</span>
+            <span class="pay-pill">USD $</span>
+            <span class="pay-pill">Visa / Mastercard</span>
+            <span class="pay-pill">AMEX</span>
+            <span class="pay-pill pay-pill-accent">OXXO Pay</span>
+            <span class="pay-pill">SPEI</span>
+            <span class="pay-pill">Apple Pay</span>
+            <span class="pay-pill">Google Pay</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HERRAMIENTAS / ECOSISTEMA (LIGHT + CONVERGENCIA) ================= -->
+    <section class="section section-light" id="herramientas">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="tools_eyebrow">ECOSISTEMA OPERATIVO</span>
+          <h2 data-i18n="tools_title">Todas las herramientas en un solo panel</h2>
+          <p data-i18n="tools_subtitle">
+            Desde el diseño del mapa hasta el último escaneo en puerta, controla tu evento sin depender de múltiples proveedores.
+          </p>
+        </div>
+
+        <div class="bento-grid converge-group">
+          <!-- Tool 1: QR & Wallet -->
+          <article class="bento-card" data-converge="left" data-distance="90">
+            <div class="bento-top">
+              <span class="bento-tag">01</span>
+              <h3 data-i18n="tool1_title">Boletos QR antifraude</h3>
+              <p data-i18n="tool1_desc">
+                Emisión automática con código QR único encriptado, envío inmediato por correo y WhatsApp, y compatibilidad móvil lista para mostrar desde pantalla.
+              </p>
+            </div>
+            <div class="mini-ticket-visual" aria-hidden="true">
+              <div class="mini-ticket-left">
+                <small>VIP ACCESS · GATE B</small>
+                <strong>SEC 104 · ROW 3 · SEAT 12</strong>
+                <span class="ticket-verified">VERIFIED</span>
+              </div>
+              <div class="mini-qr-box">
+                <svg viewBox="0 0 48 48" fill="currentColor">
+                  <rect x="4" y="4" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="3"/>
+                  <rect x="9" y="9" width="4" height="4"/>
+                  <rect x="30" y="4" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="3"/>
+                  <rect x="35" y="9" width="4" height="4"/>
+                  <rect x="4" y="30" width="14" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="3"/>
+                  <rect x="9" y="35" width="4" height="4"/>
+                  <rect x="23" y="23" width="5" height="5"/>
+                  <rect x="31" y="23" width="5" height="5"/>
+                  <rect x="39" y="23" width="5" height="5"/>
+                  <rect x="23" y="31" width="5" height="5"/>
+                  <rect x="35" y="31" width="9" height="5"/>
+                  <rect x="23" y="39" width="9" height="5"/>
+                  <rect x="39" y="39" width="5" height="5"/>
+                </svg>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tool 2: Access Control (Interactive QR Scanner Demo) -->
+          <article class="bento-card bento-card-dark" data-converge="right" data-distance="90">
+            <div class="bento-top">
+              <span class="bento-tag">02</span>
+              <h3 data-i18n="tool2_title">Control de acceso en puerta</h3>
+              <p data-i18n="tool2_desc">
+                Escanea desde smartphones iOS o Android, bloquea boletos duplicados al instante y monitorea el aforo por acceso en vivo.
+              </p>
+            </div>
+
+            <div class="scanner-demo" id="scannerDemo">
+              <div class="scanner-screen is-valid" id="qrScreen">
+                <div class="scan-laser" aria-hidden="true"></div>
+                <span class="scanner-status-pill" id="qrStatus">ACCESO VÁLIDO</span>
+                <strong id="qrAttendee">Carlos M. · Palco Norte #14</strong>
+                <small id="qrMeta">Puerta 2 · Validado en 0.3s</small>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm scanner-btn" id="btnScanDemo" data-i18n="tool2_btn">
+                Simular escaneo QR
+              </button>
+            </div>
+          </article>
+
+          <!-- Tool 3: Real-time reports -->
+          <article class="bento-card" data-converge="left" data-distance="90">
+            <div class="bento-top">
+              <span class="bento-tag">03</span>
+              <h3 data-i18n="tool3_title">Reportes en tiempo real</h3>
+              <p data-i18n="tool3_desc">
+                Visualiza ingresos netos, boletos vendidos por zona, pagos en efectivo OXXO pendientes o liquidados y exporta cortes en Excel/CSV con un clic.
+              </p>
+            </div>
+            <div class="chart-visual" aria-hidden="true">
+              <div class="chart-row">
+                <span class="chart-kpi">$482,900</span>
+                <span class="chart-delta">+24.6%</span>
+              </div>
+              <div class="chart-bars">
+                <span style="height: 38%"></span>
+                <span style="height: 55%"></span>
+                <span style="height: 46%"></span>
+                <span style="height: 74%"></span>
+                <span style="height: 68%"></span>
+                <span style="height: 92%" class="active"></span>
+                <span style="height: 100%" class="active"></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tool 4: Seating Maps -->
+          <article class="bento-card" data-converge="right" data-distance="90">
+            <div class="bento-top">
+              <span class="bento-tag">04</span>
+              <h3 data-i18n="tool4_title">Mapas de asientos interactivos</h3>
+              <p data-i18n="tool4_desc">
+                Mapas vectoriales ligeros para estadios, teatros, arenas y mesas VIP. Selección táctil fluida desde celular con precios diferenciados por sección.
+              </p>
+            </div>
+            <div class="map-visual" aria-hidden="true">
+              <div class="map-pitch">STAGE / FIELD</div>
+              <div class="map-zones">
+                <span class="mz-vip">VIP</span>
+                <span class="mz-pref">PREF</span>
+                <span class="mz-gen">GEN</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOLUCIONES POR TIPO DE EVENTO (DARK + TABS + CONVERGENCIA) ================= -->
+    <section class="section section-dark" id="soluciones">
+      <div class="container">
+        <div class="section-header section-header-dark reveal">
+          <span class="eyebrow" data-i18n="sol_eyebrow">SOLUCIONES A LA MEDIDA</span>
+          <h2 data-i18n="sol_title">Diseñada para cada modelo de negocio</h2>
+          <p data-i18n="sol_subtitle">
+            Selecciona tu industria para ver cómo Boleto Confirmado se adapta a tu operación diaria.
+          </p>
+        </div>
+
+        <div class="tabs-bar reveal" role="tablist" aria-label="Soluciones por tipo de cliente">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="sports" data-i18n="tab_sports">
+            Deportes y Estadios
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="concerts" data-i18n="tab_concerts">
+            Conciertos y Festivales
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="ticketeras" data-i18n="tab_ticketeras">
+            Ticketeras Locales
+          </button>
+        </div>
+
+        <div class="tab-panel converge-group" id="solutionPanel" role="tabpanel">
+          <div class="tab-content-col" data-converge="left" data-distance="85">
+            <span class="panel-kicker" id="solKicker">CLUBES, LIGAS Y RECINTOS DEPORTIVOS</span>
+            <h3 id="solHeading">Llena tu estadio con abonos, mapas exactos y acceso ágil</h3>
+            <p id="solDesc">
+              Gestiona temporadas completas, partidos individuales y zonas VIP con mapas interactivos de precisión y validación de alto flujo en torniquetes o dispositivos móviles.
+            </p>
+            <ul class="check-list" id="solFeatures"></ul>
+            <a
+              href="#"
+              id="solCta"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Cotizar solución deportiva
+            </a>
+          </div>
+
+          <div class="tab-visual-col" data-converge="right" data-distance="85">
+            <div class="solution-card-ui">
+              <div class="ui-card-head">
+                <span class="ui-badge" id="solUiBadge">OPERACIÓN DE ESTADIO</span>
+                <span class="ui-status" id="solUiStatus">Activo</span>
+              </div>
+              <div class="ui-stat-big">
+                <strong id="solStatValue">+38%</strong>
+                <span id="solStatLabel">Conversión directa desde tu sitio oficial</span>
+              </div>
+              <div class="ui-bars" id="solUiMetrics"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROCESO DE LANZAMIENTO (LIGHT SOFT + CONVERGENCIA) ================= -->
+    <section class="section section-light-soft steps-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="steps_eyebrow">IMPLEMENTACIÓN ÁGIL</span>
+          <h2 data-i18n="steps_title">Lanza tu plataforma en días, no en meses</h2>
+        </div>
+
+        <div class="steps-grid converge-group">
+          <div class="step-item" data-converge="left" data-distance="80">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step1_title">Configuramos tu marca</h3>
+            <p data-i18n="step1_desc">Conectamos tu dominio, logotipo, paleta visual y estructura de eventos o recintos.</p>
+          </div>
+          <div class="step-item" data-converge="up" data-distance="50">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step2_title">Activamos cobros MXN y USD</h3>
+            <p data-i18n="step2_desc">Integramos pagos con tarjeta, wallets y OXXO con tus reglas de comisiones y moneda.</p>
+          </div>
+          <div class="step-item" data-converge="right" data-distance="80">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step3_title">Publica, vende y escanea</h3>
+            <p data-i18n="step3_desc">Sal en vivo con soporte directo por WhatsApp para tu equipo antes y durante cada evento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORMULARIO DE DEMO + WHATSAPP (LIGHT + CONVERGENCIA) ================= -->
+    <section class="section section-light" id="demo">
+      <div class="container">
+        <div class="demo-wrapper converge-group">
+          <div class="demo-info" data-converge="left" data-distance="75">
+            <span class="eyebrow" data-i18n="demo_eyebrow">SOLICITA UNA DEMO PERSONALIZADA</span>
+            <h2 data-i18n="demo_title">Lleva tu operación de boletos al siguiente nivel</h2>
+            <p data-i18n="demo_subtitle">
+              Cuéntanos brevemente sobre tus eventos o proyecto de ticketera. Al enviar el formulario se abrirá WhatsApp con tu solicitud lista para atenderte de inmediato.
+            </p>
+
+            <div class="contact-cards">
+              <a
+                href="#"
+                class="contact-card wa-direct-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.87 11.87 0 005.78 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z"/>
+                  </svg>
+                </span>
+                <div>
+                  <small data-i18n="demo_direct_label">Atención directa por WhatsApp</small>
+                  <strong>+52 55 4700 0926</strong>
+                </div>
+              </a>
+
+              <div class="coverage-badges">
+                <span data-i18n="demo_cov_mx">🇲🇽 Cobertura México (MXN + OXXO)</span>
+                <span data-i18n="demo_cov_us">🇺🇸 Cobertura Estados Unidos (USD)</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="demo-form" id="demoForm" novalidate data-converge="right" data-distance="75">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fName" data-i18n="form_name_label">Tu nombre *</label>
+                <input
+                  type="text"
+                  id="fName"
+                  name="name"
+                  required
+                  data-i18n-placeholder="form_name_ph"
+                  placeholder="Ej. Ana López"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="fCompany" data-i18n="form_company_label">Empresa, club o proyecto *</label>
+                <input
+                  type="text"
+                  id="fCompany"
+                  name="company"
+                  required
+                  data-i18n-placeholder="form_company_ph"
+                  placeholder="Ej. Arena Norte / Club FC"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fType" data-i18n="form_type_label">Tipo de operación</label>
+                <select id="fType" name="type">
+                  <option value="sports" data-i18n="opt_sports">Deportes / Estadio</option>
+                  <option value="concerts" data-i18n="opt_concerts">Conciertos / Festivales</option>
+                  <option value="ticketera" data-i18n="opt_ticketera">Ticketera Local (Marca Blanca)</option>
+                  <option value="other" data-i18n="opt_other">Otros eventos / Conferencias</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="fMarket" data-i18n="form_market_label">Mercado principal</label>
+                <select id="fMarket" name="market">
+                  <option value="MX" data-i18n="opt_mx">México (MXN + OXXO)</option>
+                  <option value="US" data-i18n="opt_us">Estados Unidos (USD)</option>
+                  <option value="BOTH" data-i18n="opt_both">México y Estados Unidos</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="fNotes" data-i18n="form_notes_label">Cuéntanos qué necesitas (opcional)</label>
+              <textarea
+                id="fNotes"
+                name="notes"
+                rows="3"
+                data-i18n-placeholder="form_notes_ph"
+                placeholder="Ej. Volumen estimado de boletos, mapa de asientos, fecha de lanzamiento..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span data-i18n="form_submit">Enviar solicitud por WhatsApp</span>
+            </button>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (DARK) ================= -->
+  <footer class="footer section-dark">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="7" fill="#25df74" />
+              <path d="M8.5 14.5L12.2 18.2L19.8 10.2" stroke="#0a0a0a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-text">boleto<strong>confirmado</strong><span class="brand-tld">.mx</span></span>
+        </a>
+        <p data-i18n="footer_desc">
+          Tecnología de boletería marca blanca para organizadores, clubes deportivos y ticketeras locales en México y Estados Unidos.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#vista-movil" data-i18n="nav_mobile">Vista Móvil</a>
+        <a href="#marca-blanca" data-i18n="nav_whitelabel">Marca Blanca</a>
+        <a href="#herramientas" data-i18n="nav_tools">Herramientas</a>
+        <a href="#soluciones" data-i18n="nav_solutions">Soluciones</a>
+        <a href="#demo" data-i18n="nav_demo">Demo</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 boletoconfirmado.mx · <span data-i18n="footer_rights">Todos los derechos reservados.</span></span>
+        <a href="#" class="wa-direct-link" target="_blank" rel="noopener noreferrer">WhatsApp: +52 55 4700 0926</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING WHATSAPP ================= -->
+  <a
+    href="#"
+    class="wa-float wa-direct-link"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.49 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.87 11.87 0 005.78 1.47h.01c6.57 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.73.98 1-3.63-.24-.37a9.85 9.85 0 01-1.52-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.89 6.99c0 5.46-4.44 9.88-9.9 9.88zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.2 5.07 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
